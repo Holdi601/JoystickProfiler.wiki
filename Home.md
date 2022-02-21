@@ -1,1 +1,2 @@
 Welcome to the JoystickProfiler wiki!
+Joypro is a tool which lets you manage your DirectInput Controls over various games. Currently supported are DCS and IL2 BoX. Star Citizen is in the works, however it got some weird behaviour, so I am working on it, but not pushing it to be out. Other games may be supported as well. Or help them being supported yourself. Afterall this is an open source project, if you can code .Net and have a game you want to have supported. Great lets work on it together.
