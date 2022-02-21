@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/Holdi601/JoystickProfiler/wiki)
 - [How JoyPro Works](https://github.com/Holdi601/JoystickProfiler/wiki/Basic-Principle-behind-Joypro)
-- [How to Install]
+- [How to Install](https://github.com/Holdi601/JoystickProfiler/wiki/How-to-Install)
 - [Relations](https://github.com/Holdi601/JoystickProfiler/wiki/Relations)
   - [Add or Edit a Relation](https://github.com/Holdi601/JoystickProfiler/wiki/Add-or-Edit-A-Relation)
 - [Bind a Joystick]
