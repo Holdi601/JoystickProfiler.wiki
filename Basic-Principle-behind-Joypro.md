@@ -1,5 +1,3 @@
-# Basic Principle behind JoyPro
-
 Every game has a certain amount of inputs. DCS has for the same action multiple Inputs across all airframes. Each Input action has an ID. JoyPro lets you create groups (called Relations) of IDs, and bind a single DirectInput Device Input to all of them. 
 Sometimes IDs for inputs matches across airframes for what it is logically supposed to do. However there can be times, where an Input ID exist but does logically something completely different. 
 If you create or edit a Relation, you see in the added Item list, for which aircrafts and games which ID is active. And Manipulate it there. Read more about this in the Add/Edit Relation section.
