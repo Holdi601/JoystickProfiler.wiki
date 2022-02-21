@@ -1,0 +1,22 @@
+**Wiki**
+
+- [Home](https://github.com/Holdi601/JoystickProfiler/wiki)
+- [How JoyPro Works](https://github.com/Holdi601/JoystickProfiler/wiki/Basic-Principle-behind-Joypro)
+- [How to Install]
+- [Relations](https://github.com/Holdi601/JoystickProfiler/wiki/Relations)
+  - [Add or Edit a Relation](https://github.com/Holdi601/JoystickProfiler/wiki/Add-or-Edit-A-Relation)
+- [Bind a Joystick]
+  - [Table Mode]
+  - [Visual Assigning Mode]
+- [Loading & Saving]
+- [Modifiers]
+- [Managing the Overview]
+- [Database]
+- [Validation]
+- [Layouts]
+- [Import your Inputs from the Game]
+- [Exchange Devices]
+- [Restoring Controls]
+- [Ingame Overlay]
+- [Export]
+- [Common Problems & Troubleshooting & Bug Reporting]
