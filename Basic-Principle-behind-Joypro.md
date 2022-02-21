@@ -8,22 +8,3 @@ In order to offer all possible inputs in a search to create Relations, Joystick 
 Some games also have an implicit amount of default inputs, which need to be compensated for. Otherwise if you wouldn't compensate for it, you would always have the default inputs and on top of it, the inputs you would have exported JoyPro from. This Information can be found in JoyPro/CleanProfile.
 
 Once you have setup the Relations and made a DirectInput bind to them, and press export. JoyPro converts the Internal DataStructures to the external structures of each supported Game.
-
-Here a small overview how roughly the DataStructure Works in JoyPro vs DCS
-
-DataStructures:
-JoyPro
-List of Relations:
---Contains the DirectInput Device and Input
---Contains List of Relation Items:
-----Each Item contains 1 input ID, and the game it is from and whether its an axis:
-------Contains List for Planes it is active for.
-
-DCS:
-Planes:
---InputType:
-----InputDevice:
-------Axis:
---------ID, Description and Axis
-------Button:
---------ID, Description and Button
