@@ -1,0 +1,1 @@
+A Relation is a group of logical linked Inputs. These Inputs come from each game. Often one Input can be found on several aircraft, however not always they share the same functionality.
