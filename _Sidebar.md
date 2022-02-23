@@ -5,7 +5,7 @@
 - [How to Install](https://github.com/Holdi601/JoystickProfiler/wiki/How-to-Install)
 - [Relations](https://github.com/Holdi601/JoystickProfiler/wiki/Relations)
   - [Add or Edit a Relation](https://github.com/Holdi601/JoystickProfiler/wiki/Add-or-Edit-A-Relation)
-- [Bind a Joystick]
+- [Bind a Joystick](https://github.com/Holdi601/JoystickProfiler/wiki/Bind-a-Joystick)
   - [Table Mode]
   - [Visual Assigning Mode]
 - [Loading & Saving]
