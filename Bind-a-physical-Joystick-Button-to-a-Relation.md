@@ -11,3 +11,6 @@ Saturation X, the Saturation in X axis, if it shouldn't be from 0-100% and inste
 The last column is the user curve. If you selected user curve as the boolean, a button instead will appear, where you can put in all the 11 values from 0 to 100% in 10% steps in. 
 
 If you assign a Button relation all these 4 fields are drop down lists for Modifiers. If you want to assign a Modifier you would need to go first in the Modifier Manager, create it there and then select it in the Dropdown menu. As it is 4 fields it allows you to maximum have 4 modifiers per relation. 
+
+If you are in Visual mode and want to come back. Either restart the program (after you saved your progress obviously ;) ) or simply click on Table Mode:
+![image](https://user-images.githubusercontent.com/18192322/155908929-801b489c-432c-4658-a137-23c7df58859f.png)
