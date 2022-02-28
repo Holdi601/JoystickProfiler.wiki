@@ -8,7 +8,7 @@
 - [Bind a Joystick](https://github.com/Holdi601/JoystickProfiler/wiki/Bind-a-Joystick)
   - [Table Mode](https://github.com/Holdi601/JoystickProfiler/wiki/Bind-a-physical-Joystick-Button-to-a-Relation)
   - [Visual Assigning Mode](https://github.com/Holdi601/JoystickProfiler/wiki/Bind-a-physical-Joystick-Button-to-a-Relation-in-Table-Mode)
-- [Loading & Saving]
+- [Loading & Saving](https://github.com/Holdi601/JoystickProfiler/wiki/Loading-and-Saving)
 - [Modifiers]
 - [Managing the Overview]
 - [Database]
