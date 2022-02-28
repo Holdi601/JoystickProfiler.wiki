@@ -6,7 +6,7 @@
 - [Relations](https://github.com/Holdi601/JoystickProfiler/wiki/Relations)
   - [Add or Edit a Relation](https://github.com/Holdi601/JoystickProfiler/wiki/Add-or-Edit-A-Relation)
 - [Bind a Joystick](https://github.com/Holdi601/JoystickProfiler/wiki/Bind-a-Joystick)
-  - [Table Mode]
+  - [Table Mode](https://github.com/Holdi601/JoystickProfiler/wiki/Bind-a-physical-Joystick-Button-to-a-Relation)
   - [Visual Assigning Mode]
 - [Loading & Saving]
 - [Modifiers]
