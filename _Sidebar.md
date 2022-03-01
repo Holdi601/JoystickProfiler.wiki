@@ -14,7 +14,7 @@
 - [Database](https://github.com/Holdi601/JoystickProfiler/wiki/Database)
 - [Validation](https://github.com/Holdi601/JoystickProfiler/wiki/Validation)
 - [Layouts](https://github.com/Holdi601/JoystickProfiler/wiki/Layouts)
-- [Import your Inputs from the Game]
+- [Import your Inputs from the Game](https://github.com/Holdi601/JoystickProfiler/wiki/Import-your-current-Controls-from-the-Game)
 - [Exchange Devices]
 - [Restoring Controls]
 - [Ingame Overlay]
