@@ -13,7 +13,7 @@
 - [Managing the Overview](https://github.com/Holdi601/JoystickProfiler/wiki/Managing-the-Overview)
 - [Database](https://github.com/Holdi601/JoystickProfiler/wiki/Database)
 - [Validation](https://github.com/Holdi601/JoystickProfiler/wiki/Validation)
-- [Layouts]
+- [Layouts](https://github.com/Holdi601/JoystickProfiler/wiki/Layouts)
 - [Import your Inputs from the Game]
 - [Exchange Devices]
 - [Restoring Controls]
