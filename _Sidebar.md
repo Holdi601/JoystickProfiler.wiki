@@ -11,7 +11,7 @@
 - [Loading & Saving](https://github.com/Holdi601/JoystickProfiler/wiki/Loading-and-Saving)
 - [Modifiers](https://github.com/Holdi601/JoystickProfiler/wiki/Modifiers)
 - [Managing the Overview](https://github.com/Holdi601/JoystickProfiler/wiki/Managing-the-Overview)
-- [Database]
+- [Database](https://github.com/Holdi601/JoystickProfiler/wiki/Database)
 - [Validation]
 - [Layouts]
 - [Import your Inputs from the Game]
