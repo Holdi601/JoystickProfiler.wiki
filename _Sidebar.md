@@ -10,7 +10,7 @@
   - [Visual Assigning Mode](https://github.com/Holdi601/JoystickProfiler/wiki/Bind-a-physical-Joystick-Button-to-a-Relation-in-Table-Mode)
 - [Loading & Saving](https://github.com/Holdi601/JoystickProfiler/wiki/Loading-and-Saving)
 - [Modifiers](https://github.com/Holdi601/JoystickProfiler/wiki/Modifiers)
-- [Managing the Overview]
+- [Managing the Overview](https://github.com/Holdi601/JoystickProfiler/wiki/Managing-the-Overview)
 - [Database]
 - [Validation]
 - [Layouts]
@@ -19,4 +19,5 @@
 - [Restoring Controls]
 - [Ingame Overlay]
 - [Export]
+- [Settings]
 - [Common Problems & Troubleshooting & Bug Reporting]
