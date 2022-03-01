@@ -14,3 +14,12 @@ If you assign a Button relation all these 4 fields are drop down lists for Modif
 
 If you are in Visual mode and want to come back. Either restart the program (after you saved your progress obviously ;) ) or simply click on Table Mode:
 ![image](https://user-images.githubusercontent.com/18192322/155908929-801b489c-432c-4658-a137-23c7df58859f.png)
+
+You can also create a dummy Joystick and bind a button to by right clicking on the Assign Button:
+![image](https://user-images.githubusercontent.com/18192322/156229858-cef6c2b0-1f12-4d59-bd78-86bb5406d925.png)
+
+The top list contains all the known Joysticks. You can add new ones with the Dummy line, however you need to keep the shown format with device name and device UUID
+
+Then you can select from the Bottom list the input you want to bind to the Relation.
+
+
