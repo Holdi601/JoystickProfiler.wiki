@@ -12,7 +12,7 @@
 - [Modifiers](https://github.com/Holdi601/JoystickProfiler/wiki/Modifiers)
 - [Managing the Overview](https://github.com/Holdi601/JoystickProfiler/wiki/Managing-the-Overview)
 - [Database](https://github.com/Holdi601/JoystickProfiler/wiki/Database)
-- [Validation]
+- [Validation](https://github.com/Holdi601/JoystickProfiler/wiki/Validation)
 - [Layouts]
 - [Import your Inputs from the Game]
 - [Exchange Devices]
