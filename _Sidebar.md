@@ -16,7 +16,7 @@
 - [Layouts](https://github.com/Holdi601/JoystickProfiler/wiki/Layouts)
 - [Import your Inputs from the Game](https://github.com/Holdi601/JoystickProfiler/wiki/Import-your-current-Controls-from-the-Game)
 - [Exchange Devices](https://github.com/Holdi601/JoystickProfiler/wiki/Exchange-Device)
-- [Restoring Controls]
+- [Restoring Controls](https://github.com/Holdi601/JoystickProfiler/wiki/Restoring-Controls)
 - [In-game Overlay]
 - [Export]
 - [Settings]
